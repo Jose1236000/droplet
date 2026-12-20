@@ -1,0 +1,6 @@
+{
+  "versionCode": 5,
+  "versionName": "1.4",
+  "notes": "Built for Android 16, which avoids the older-app warning.",
+  "apk": "Droplet.apk"
+}
