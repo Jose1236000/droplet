@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
+  "versionCode": 25,
   "versionName": "2.8",
-  "notes": "Goes back to how 2.4 worked. The automatic tap is gone, and new versions download in your browser.",
-  "apk": "Droplet-simple.apk"
+  "notes": "The full version, the same as 2.3: typing in the popup and updates inside the app. Droplet typing can read your screen, so it stays off until you turn it on. Google blocked 2.3, so it may block this too.",
+  "apk": "Droplet.apk"
 }
