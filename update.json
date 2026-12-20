@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "notes": "Redrawn glass orb that falls into your assistant. Updates are now built in, with nothing to type.",
+  "versionCode": 8,
+  "versionName": "1.7",
+  "notes": "The animation can now play when you say Hey Google or hold the power button. To do that, Droplet sees the name of each window that opens. You can turn it off.",
   "apk": "Droplet.apk"
 }
