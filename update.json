@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "2.6",
-  "notes": "Typing in the popup is back. You pick the spot once and Droplet taps it after you pull down. It needs a new Accessibility switch that lets Droplet tap the screen. It starts off and can't read your screen.",
+  "versionCode": 22,
+  "versionName": "2.7",
+  "notes": "Goes back to how 2.5 worked. The automatic tap and its Accessibility switch are gone.",
   "apk": "Droplet-simple.apk"
 }
