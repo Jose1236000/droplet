@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "notes": "Redrawn glass orb. It now falls into your assistant instead of staying at the top and darkening the screen.",
+  "versionCode": 7,
+  "versionName": "1.6",
+  "notes": "Redrawn glass orb that falls into your assistant. Updates are now built in, with nothing to type.",
   "apk": "Droplet.apk"
 }
