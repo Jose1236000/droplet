@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2",
-  "notes": "Fixes the crash in 2.1 and removes automatic updating.",
+  "versionCode": 15,
+  "versionName": "2.3",
+  "notes": "Includes the crash fix and the smoother orb. Installs over any earlier version, including the simple one.",
   "apk": "Droplet.apk"
 }
