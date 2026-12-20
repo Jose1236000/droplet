@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "2.7",
-  "notes": "Goes back to how 2.5 worked. The automatic tap and its Accessibility switch are gone.",
+  "versionCode": 23,
+  "versionName": "2.8",
+  "notes": "Goes back to how 2.4 worked. The automatic tap is gone, and new versions download in your browser.",
   "apk": "Droplet-simple.apk"
 }
