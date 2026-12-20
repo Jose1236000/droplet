@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "2.4",
-  "notes": "This is the simpler version, made to avoid Google's warning. It removes typing in the popup and updating inside the app. New versions open in your browser instead. The camera pull, the looks and the Hey Google animation stay.",
+  "versionCode": 20,
+  "versionName": "2.5",
+  "notes": "Check for updates is back inside the app. Still no screen reading or typing helper.",
   "apk": "Droplet-simple.apk"
 }
