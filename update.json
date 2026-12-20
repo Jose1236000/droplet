@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "notes": "Pulling down now opens your assistant ready to type. Hey Google still uses your voice. You can change this under When you pull down.",
+  "versionCode": 11,
+  "versionName": "2.0",
+  "notes": "New optional Droplet typing switch. It taps the text box in your assistant's popup after you pull down. It can read your screen to do that, so it stays off until you turn it on in Accessibility.",
   "apk": "Droplet.apk"
 }
