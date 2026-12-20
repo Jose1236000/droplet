@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
-  "notes": "New optional Droplet typing switch. It taps the text box in your assistant's popup after you pull down. It can read your screen to do that, so it stays off until you turn it on in Accessibility.",
+  "versionCode": 12,
+  "versionName": "2.1",
+  "notes": "Smoother orb. Opening your assistant no longer freezes the animation, and slower phones switch to a lighter version by themselves.",
   "apk": "Droplet.apk"
 }
