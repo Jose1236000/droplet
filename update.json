@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "2.5",
+  "versionCode": 17,
+  "versionName": "2.3",
   "notes": "Includes the crash fix and the smoother orb. Installs over any earlier version, including the simple one.",
   "apk": "Droplet.apk"
 }
