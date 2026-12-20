@@ -4,8 +4,8 @@ Drag down from the front camera to open your default assistant on Android.
 
 This repo holds the files the app updates from:
 
-- `Droplet.apk`: the full version
+- `Droplet.apk`: the older full version (2.3), which Google Play Protect blocked
 - `update.json`: tells the app which version that is
-- `Droplet-simple.apk`: a simpler version with no screen reading, no internet access and no in-app updates
+- `Droplet-simple.apk`: the current version. It cannot read the screen, and uses the internet only for its own updates
 
 In Droplet, go to **Updates** and tap **Check for updates**.

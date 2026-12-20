@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "2.5",
-  "notes": "Check for updates is back inside the app. Still no screen reading or typing helper.",
+  "versionCode": 21,
+  "versionName": "2.6",
+  "notes": "Typing in the popup is back. You pick the spot once and Droplet taps it after you pull down. It needs a new Accessibility switch that lets Droplet tap the screen. It starts off and can't read your screen.",
   "apk": "Droplet-simple.apk"
 }
