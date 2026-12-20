@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "notes": "Much faster animation for Hey Google and the power button. The update button now always looks for the newest version.",
+  "versionCode": 10,
+  "versionName": "1.9",
+  "notes": "Pulling down now opens your assistant ready to type. Hey Google still uses your voice. You can change this under When you pull down.",
   "apk": "Droplet.apk"
 }
