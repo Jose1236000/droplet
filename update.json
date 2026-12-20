@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1",
-  "notes": "Smoother orb. Opening your assistant no longer freezes the animation, and slower phones switch to a lighter version by themselves.",
+  "versionCode": 13,
+  "versionName": "2.2",
+  "notes": "Fixes the crash in 2.1 and removes automatic updating.",
   "apk": "Droplet.apk"
 }
