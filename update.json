@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "notes": "Built for Android 16, which avoids the older-app warning.",
+  "versionCode": 6,
+  "versionName": "1.5",
+  "notes": "Redrawn glass orb. It now falls into your assistant instead of staying at the top and darkening the screen.",
   "apk": "Droplet.apk"
 }
