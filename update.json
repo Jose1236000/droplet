@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "notes": "The animation can now play when you say Hey Google or hold the power button. To do that, Droplet sees the name of each window that opens. You can turn it off.",
+  "versionCode": 9,
+  "versionName": "1.8",
+  "notes": "Much faster animation for Hey Google and the power button. The update button now always looks for the newest version.",
   "apk": "Droplet.apk"
 }
